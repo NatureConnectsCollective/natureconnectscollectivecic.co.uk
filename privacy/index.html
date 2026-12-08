@@ -249,13 +249,16 @@
   .legal-hero .section-heading { margin-bottom: .8rem; }
   .legal-updated { font-size: .85rem; color: var(--text-light); }
   .legal-body { padding: 4rem 6vw 6rem; }
-  .legal-inner { max-width: 760px; }
+  .legal-layout { max-width: 760px; }
   .legal-summary {
     background: var(--cream); border-left: 3px solid var(--forest-mid);
     border-radius: 0 12px 12px 0; padding: 1.4rem 1.6rem; margin-bottom: 3rem;
     color: var(--text-dark); font-size: 1rem; line-height: 1.8;
   }
-  .legal-toc { margin-bottom: 3rem; }
+  .legal-toc { margin-bottom: 1rem; }
+  .legal-toc a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+  .legal-toc a:hover { color: var(--amber-text); }
+  .legal-toc a[aria-current="true"] { color: var(--amber-text); font-weight: 500; }
   .legal-toc h2 { font-family: var(--font-body); font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--amber-text); font-weight: 500; margin-bottom: .8rem; }
   .legal-toc ol { padding-left: 1.2rem; columns: 2; column-gap: 2.5rem; }
   .legal-toc li { font-size: .92rem; margin-bottom: .35rem; break-inside: avoid; }
@@ -276,6 +279,28 @@
   .legal-table th, .legal-table td { text-align: left; vertical-align: top; padding: .8rem .9rem; border-bottom: 1px solid var(--cream-dark); color: var(--text-mid); line-height: 1.7; }
   .legal-table th { font-weight: 500; color: var(--text-dark); background: var(--cream); }
   .legal-table-wrap { overflow-x: auto; }
+  .legal-inner > h2.legal-h:first-child { margin-top: 2rem; }
+
+  /* Laptop and desktop: contents list becomes a sticky sidebar on the right */
+  @media (min-width: 1100px) {
+    .legal-layout {
+      max-width: none;
+      display: grid;
+      grid-template-columns: minmax(0, 760px) 260px;
+      grid-template-areas: "summary toc" "content toc";
+      column-gap: 5rem;
+      align-items: start;
+    }
+    .legal-summary { grid-area: summary; margin-bottom: 0; }
+    .legal-inner { grid-area: content; }
+    .legal-toc {
+      grid-area: toc; position: sticky; top: 110px;
+      max-height: calc(100vh - 130px); overflow-y: auto;
+      border-left: 1px solid var(--cream-dark); padding-left: 1.6rem; margin-bottom: 0;
+    }
+    .legal-toc ol { columns: 1; }
+    .legal-toc li { font-size: .88rem; margin-bottom: .55rem; }
+  }
 
   @media (max-width: 900px) {
     .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
@@ -329,7 +354,7 @@
     <p class="legal-updated">Last updated: 8 December 2026</p>
   </section>
   <section class="legal-body">
-    <div class="legal-inner">
+    <div class="legal-layout">
       <p class="legal-summary">We collect very little. If you contact us, we use your details to reply and nothing else. We don&rsquo;t use cookies or tracking, we don&rsquo;t send marketing unless you ask, and we never sell your information.</p>
       <div class="legal-toc" role="navigation" aria-label="On this page">
         <h2>On this page</h2>
@@ -348,6 +373,7 @@
           <li><a href="#changes">Changes to this policy</a></li>
         </ol>
       </div>
+      <div class="legal-inner">
       <h2 class="legal-h" id="who-we-are">1. Who we are</h2>
       <p>Nature Connects Collective CIC is responsible for the personal information described in this policy. In data protection law that makes us the &ldquo;controller&rdquo;.</p>
       <p>We are a community interest company registered in England and Wales, company number 17589115. Our registered office is 20 Coney Grove, Brookvale, Runcorn, WA7 6BT.</p>
@@ -413,6 +439,7 @@
       <h2 class="legal-h" id="changes">12. Changes to this policy</h2>
       <p>We will update this policy when the way we use personal information changes, for example when we start taking bookings. The date at the top of the page shows when it was last updated.</p>
       <p>See also our <a href="/cookies/">Cookies Policy</a>.</p>
+      </div>
     </div>
   </section>
 </main>
@@ -470,6 +497,17 @@
   document.addEventListener('keydown', e => {
     if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
   });
+
+  // Contents list: highlight the section currently being read
+  const tocLinks = [...document.querySelectorAll('.legal-toc a')];
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        tocLinks.forEach(l => l.setAttribute('aria-current', String(l.getAttribute('href') === '#' + en.target.id)));
+      }
+    });
+  }, { rootMargin: '-110px 0px -65% 0px' });
+  document.querySelectorAll('h2.legal-h').forEach(h => spy.observe(h));
 </script>
 </body>
 </html>
