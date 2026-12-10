@@ -1,0 +1,464 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cookies Policy | Nature Connects Collective CIC</title>
+<meta name="description" content="Nature Connects Collective CIC does not use cookies, analytics or tracking on its website. Find out more.">
+<link rel="canonical" href="https://natureconnectscollectivecic.co.uk/cookies/">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<meta name="theme-color" content="#1D4A3E">
+<style>
+  /* ── FONTS (self-hosted, SIL Open Font License; no requests to Google) ── */
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/cormorant-garamond-latin-300-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/cormorant-garamond-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300; font-display: swap; src: url('/fonts/cormorant-garamond-latin-300-italic.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2'); }
+  @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/dm-sans-latin-300-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-sans-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-sans-latin-500-normal.woff2') format('woff2'); }
+
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --forest:    #1D4A3E;
+    --forest-mid:#2C6B59;
+    --sage:      #6B8F71;
+    --sage-light:#A8C5A0;
+    --teal:      #4A8C8C;
+    --teal-light:#7BB5B5;
+    --amber:     #C8862A;
+    --amber-light:#E8B96A;
+    --amber-text: #8C5A10;
+    --cream:     #F5F0E8;
+    --cream-dark:#EDE6D6;
+    --olive:     #7A8C3E;
+    --white:     #FDFAF5;
+    --text-dark: #1A2E28;
+    --text-mid:  #3D5A50;
+    --text-light:#56695F;
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body:    'DM Sans', sans-serif;
+  }
+
+  html { scroll-behavior: smooth; }
+  [id] { scroll-margin-top: 90px; }
+
+  /* ── ACCESSIBILITY ── */
+  a:focus-visible, button:focus-visible, select:focus-visible {
+    outline: 3px solid var(--amber);
+    outline-offset: 3px;
+  }
+  .form-group input:focus-visible,
+  .form-group select:focus-visible,
+  .form-group textarea:focus-visible {
+    outline: 2px solid var(--forest);
+    outline-offset: 1px;
+  }
+  .skip-link {
+    position: absolute; left: -9999px; top: 0;
+    background: var(--forest); color: var(--white);
+    padding: .7rem 1.2rem; border-radius: 0 0 8px 0;
+    font-size: .9rem; z-index: 300; text-decoration: none;
+  }
+  .skip-link:focus { left: 0; }
+  .hp-field { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: .01ms !important;
+      animation-delay: 0s !important;
+      transition-duration: .01ms !important;
+    }
+  }
+
+  body {
+    font-family: var(--font-body);
+    background: var(--white);
+    color: var(--text-dark);
+    font-size: 16px;
+    line-height: 1.7;
+    overflow-x: hidden;
+  }
+
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 4vw;
+    background: rgba(253,250,245,0.95);
+    backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(107,140,113,0.15);
+    transition: padding .3s;
+  }
+  .nav-logo {
+    display: flex; align-items: center; gap: .8rem;
+    text-decoration: none;
+  }
+  .nav-logo img { height: 52px; width: auto; }
+  .nav-wordmark { display: flex; flex-direction: column; line-height: 1.1; }
+  .nav-wordmark strong {
+    font-family: var(--font-display);
+    font-size: 1.05rem; font-weight: 600;
+    color: var(--forest); letter-spacing: .04em;
+  }
+  .nav-wordmark span {
+    font-size: .65rem; font-weight: 400;
+    color: var(--amber-text); letter-spacing: .14em;
+    text-transform: uppercase;
+  }
+  .nav-links {
+    display: flex; align-items: center; gap: 2rem;
+    list-style: none;
+  }
+  .nav-links a {
+    font-size: .85rem; font-weight: 400; letter-spacing: .04em;
+    color: var(--text-mid); text-decoration: none;
+    transition: color .2s;
+  }
+  .nav-links a:hover { color: var(--forest); }
+  .nav-cta {
+    background: var(--forest) !important;
+    color: var(--white) !important;
+    padding: .55rem 1.3rem !important;
+    border-radius: 2rem !important;
+    font-weight: 500 !important;
+    letter-spacing: .03em !important;
+    transition: background .2s !important;
+  }
+  .nav-cta:hover { background: #8C5A10 !important; color: var(--white) !important; box-shadow: 0 4px 16px rgba(140,90,16,0.3) !important; }
+  .nav-hamburger {
+    display: none; flex-direction: column; gap: 5px;
+    cursor: pointer; padding: .4rem; background: none; border: none;
+  }
+  .nav-hamburger span {
+    display: block; width: 24px; height: 1.5px;
+    background: var(--forest); transition: .3s;
+  }
+  .mobile-menu {
+    display: none; position: fixed; top: 0; left: 0; right: 0; bottom: 0;
+    background: var(--white); z-index: 200;
+    flex-direction: column; align-items: center; justify-content: center;
+    gap: 2rem;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a {
+    font-family: var(--font-display); font-size: 2rem; font-weight: 400;
+    color: var(--forest); text-decoration: none;
+  }
+  .mobile-close {
+    position: absolute; top: 1.5rem; right: 4vw;
+    background: none; border: none; font-size: 2rem;
+    color: var(--forest); cursor: pointer;
+  }
+
+  /* ── SECTION COMMON ── */
+  section { padding: 6rem 6vw; }
+  .section-label {
+    font-size: .72rem; letter-spacing: .18em; text-transform: uppercase;
+    color: var(--amber-text); font-weight: 500;
+    display: flex; align-items: center; gap: .6rem;
+    margin-bottom: 1rem;
+  }
+  .section-label::after {
+    content: ''; flex: 1; max-width: 40px; height: 1px;
+    background: var(--amber);
+  }
+  .section-heading {
+    font-family: var(--font-display);
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    font-weight: 300; color: var(--forest);
+    line-height: 1.15; margin-bottom: 1.2rem;
+  }
+  .section-sub {
+    font-size: 1rem; color: var(--text-mid);
+    line-height: 1.8;
+    font-weight: 300;
+  }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--text-dark);
+    padding: 4rem 6vw 2.5rem;
+  }
+  .footer-grid {
+    display: grid; grid-template-columns: 2fr 1fr 1fr;
+    gap: 4rem; margin-bottom: 3rem;
+  }
+  .footer-brand p {
+    font-size: .85rem; color: rgba(245,240,232,.65);
+    font-weight: 300; line-height: 1.8;
+    max-width: 280px; margin-top: 1rem;
+  }
+  .footer-brand .tagline {
+    font-family: var(--font-display);
+    font-size: 1rem; font-style: italic;
+    color: rgba(245,240,232,.7);
+    margin-top: .5rem; font-weight: 300;
+  }
+  .footer-col h4 {
+    font-size: .75rem; letter-spacing: .12em;
+    text-transform: uppercase; color: var(--amber-light);
+    font-weight: 500; margin-bottom: 1.2rem;
+  }
+  .footer-col a, .footer-col p {
+    display: block; font-size: .85rem;
+    color: rgba(245,240,232,.65);
+    text-decoration: none; font-weight: 300;
+    margin-bottom: .6rem; transition: color .2s;
+  }
+  .footer-col a:hover { color: var(--cream); }
+  .footer-bottom {
+    border-top: 1px solid rgba(245,240,232,.08);
+    padding-top: 1.5rem;
+    display: flex; align-items: center; justify-content: space-between;
+    flex-wrap: wrap; gap: 1rem;
+  }
+  .footer-bottom p {
+    font-size: .78rem; color: rgba(245,240,232,.55);
+    font-weight: 300;
+  }
+  .footer-logo-text {
+    font-family: var(--font-display);
+    font-size: 1.1rem; font-weight: 500; letter-spacing: .05em;
+    color: var(--white);
+  }
+
+  .footer-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+  .footer-bottom .footer-legal a { font-size: .78rem; color: rgba(245,240,232,.65); text-decoration: underline; text-underline-offset: 3px; }
+  .footer-bottom .footer-legal a:hover { color: var(--cream); }
+  .footer-company { max-width: 760px; line-height: 1.6; }
+
+
+  .footer-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+  .footer-bottom .footer-legal a { font-size: .78rem; color: rgba(245,240,232,.65); text-decoration: underline; text-underline-offset: 3px; }
+  .footer-bottom .footer-legal a:hover { color: var(--cream); }
+  .footer-company { max-width: 760px; line-height: 1.6; }
+  .footer-col h2.footer-h { font-family: var(--font-body); font-size: .75rem; letter-spacing: .12em; text-transform: uppercase; color: var(--amber-light); font-weight: 500; margin-bottom: 1.2rem; }
+
+  /* ── LEGAL PAGES ── */
+  .legal-hero { background: var(--cream); padding: 9rem 6vw 3.5rem; border-bottom: 1px solid var(--cream-dark); }
+  .legal-hero .section-heading { margin-bottom: .8rem; }
+  .legal-updated { font-size: .85rem; color: var(--text-light); }
+  .legal-body { padding: 4rem 6vw 6rem; }
+  .legal-layout { max-width: 760px; }
+  .legal-summary {
+    background: var(--cream); border-left: 3px solid var(--forest-mid);
+    border-radius: 0 12px 12px 0; padding: 1.4rem 1.6rem; margin-bottom: 3rem;
+    color: var(--text-dark); font-size: 1rem; line-height: 1.8;
+  }
+  .legal-toc { margin-bottom: 1rem; }
+  .legal-toc a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+  .legal-toc a:hover { color: var(--amber-text); }
+  .legal-toc a[aria-current="true"] { color: var(--amber-text); font-weight: 500; }
+  .legal-toc h2 { font-family: var(--font-body); font-size: .72rem; letter-spacing: .18em; text-transform: uppercase; color: var(--amber-text); font-weight: 500; margin-bottom: .8rem; }
+  .legal-toc ol { padding-left: 1.2rem; columns: 2; column-gap: 2.5rem; }
+  .legal-toc li { font-size: .92rem; margin-bottom: .35rem; break-inside: avoid; }
+  .legal-inner h2.legal-h {
+    font-family: var(--font-display); font-weight: 400; color: var(--forest);
+    font-size: clamp(1.5rem, 2.6vw, 1.9rem); line-height: 1.2;
+    margin: 3rem 0 1rem; scroll-margin-top: 100px;
+  }
+  .legal-inner h3 { font-size: 1rem; font-weight: 500; color: var(--text-dark); margin: 1.6rem 0 .5rem; }
+  .legal-inner p, .legal-inner li { font-size: .98rem; color: var(--text-mid); line-height: 1.85; }
+  .legal-inner p { margin-bottom: 1rem; }
+  .legal-inner ul { padding-left: 1.3rem; margin-bottom: 1.2rem; }
+  .legal-inner ul li { margin-bottom: .5rem; }
+  .legal-inner strong { color: var(--text-dark); font-weight: 500; }
+  .legal-inner a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
+  .legal-inner a:hover { color: var(--amber-text); }
+  .legal-table { width: 100%; border-collapse: collapse; margin: .5rem 0 1.5rem; font-size: .92rem; }
+  .legal-table th, .legal-table td { text-align: left; vertical-align: top; padding: .8rem .9rem; border-bottom: 1px solid var(--cream-dark); color: var(--text-mid); line-height: 1.7; }
+  .legal-table th { font-weight: 500; color: var(--text-dark); background: var(--cream); }
+  .legal-table-wrap { overflow-x: auto; }
+  .legal-inner > h2.legal-h:first-child { margin-top: 2rem; }
+
+  /* Laptop and desktop: contents list becomes a sticky sidebar on the right */
+  @media (min-width: 1100px) {
+    .legal-layout {
+      max-width: none;
+      display: grid;
+      grid-template-columns: minmax(0, 760px) 260px;
+      grid-template-areas: "summary toc" "content toc";
+      column-gap: 5rem;
+      align-items: start;
+    }
+    .legal-summary { grid-area: summary; margin-bottom: 0; }
+    .legal-inner { grid-area: content; }
+    .legal-toc {
+      grid-area: toc; position: sticky; top: 110px;
+      max-height: calc(100vh - 130px); overflow-y: auto;
+      border-left: 1px solid var(--cream-dark); padding-left: 1.6rem; margin-bottom: 0;
+    }
+    .legal-toc ol { columns: 1; }
+    .legal-toc li { font-size: .88rem; margin-bottom: .55rem; }
+  }
+
+  @media (max-width: 900px) {
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2.5rem; }
+    .nav-links { display: none; }
+    .nav-hamburger { display: flex; }
+    .legal-hero { padding-top: 8rem; }
+  }
+  @media (max-width: 600px) {
+    .footer-grid { grid-template-columns: 1fr; gap: 2rem; }
+    .legal-hero { padding: 7rem 5vw 2.5rem; }
+    .legal-body { padding: 3rem 5vw 4rem; }
+    .legal-toc ol { columns: 1; }
+  }
+</style>
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to main content</a>
+
+<nav>
+  <a href="/" class="nav-logo">
+    <img src="/logo-icon.png" width="52" height="52" alt="Nature Connects Collective CIC home" style="height:52px;width:52px;border-radius:50%;object-fit:cover;">
+  </a>
+  <ul class="nav-links">
+    <li><a href="/#about">Our Values</a></li>
+    <li><a href="/#services">What We Do</a></li>
+    <li><a href="/#team">Who We Are</a></li>
+    <li><a href="/#audiences">Who We Work With</a></li>
+    <li><a href="/#mission">Our Story</a></li>
+    <li><a href="/#contact" class="nav-cta">Get in Touch</a></li>
+  </ul>
+  <button type="button" class="nav-hamburger" id="menuOpen" aria-label="Open menu" aria-expanded="false" aria-controls="mobileMenu">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-modal="true" aria-label="Site menu">
+  <button type="button" class="mobile-close" id="menuClose" aria-label="Close menu">✕</button>
+  <a href="/#about">Our Values</a>
+  <a href="/#services">What We Do</a>
+  <a href="/#team">Who We Are</a>
+  <a href="/#audiences">Who We Work With</a>
+  <a href="/#mission">Our Story</a>
+  <a href="/#contact">Get in Touch</a>
+</div>
+
+<main id="main">
+  <section class="legal-hero">
+    <div class="section-label">Cookies Policy</div>
+    <h1 class="section-heading">Cookies on this website</h1>
+    <p class="legal-updated">Last updated: 8 December 2026</p>
+  </section>
+  <section class="legal-body">
+    <div class="legal-layout">
+      <p class="legal-summary">This website doesn&rsquo;t use cookies. Nothing is stored on your device when you visit, and there is no tracking or analytics.</p>
+      <div class="legal-toc" role="navigation" aria-label="On this page">
+        <h2>On this page</h2>
+        <ol>
+          <li><a href="#what-are-cookies">What cookies are</a></li>
+          <li><a href="#our-cookies">Cookies on this website</a></li>
+          <li><a href="#contact-form">Our contact form</a></li>
+          <li><a href="#other-sites">Other websites</a></li>
+          <li><a href="#if-this-changes">If this changes</a></li>
+          <li><a href="#browser-settings">Managing cookies in your browser</a></li>
+          <li><a href="#contact">Questions</a></li>
+        </ol>
+      </div>
+      <div class="legal-inner">
+      <h2 class="legal-h" id="what-are-cookies">1. What cookies are</h2>
+      <p>Cookies are small files that websites save on your phone, tablet or computer. They are often used to remember settings, measure visits or show adverts. Similar technologies, such as local storage and tracking pixels, do the same kind of job, so this policy covers those too.</p>
+      <h2 class="legal-h" id="our-cookies">2. Cookies on this website</h2>
+      <p><strong>We don&rsquo;t use any.</strong> This website doesn&rsquo;t set cookies or store anything on your device, and it doesn&rsquo;t use:</p>
+      <ul>
+        <li>analytics or visitor tracking</li>
+        <li>advertising or remarketing tags</li>
+        <li>social media buttons or embedded feeds</li>
+        <li>embedded videos or maps</li>
+      </ul>
+      <p>Our fonts and images are served from our own website, so no other company&rsquo;s service loads when you visit. That is why there is no cookie banner: there is nothing to ask your permission for.</p>
+      <h2 class="legal-h" id="contact-form">3. Our contact form</h2>
+      <p>When you send a message, the form passes your details to Formspree, the service that delivers them to our inbox. This doesn&rsquo;t place cookies on your device. Our <a href="/privacy/">Privacy Notice</a> explains how we use the information you send.</p>
+      <h2 class="legal-h" id="other-sites">4. Other websites</h2>
+      <p>Some links, such as the one to our Instagram page, take you to other websites. Those sites may set their own cookies once you are there, under their own cookie policies.</p>
+      <h2 class="legal-h" id="if-this-changes">5. If this changes</h2>
+      <p>If we ever add something that needs cookies and isn&rsquo;t essential, such as visitor statistics, we will update this policy first. Where the law requires it, we will ask your permission before setting anything, with options to accept or reject that are equally easy to use, and you will be able to change your mind at any time.</p>
+      <h2 class="legal-h" id="browser-settings">6. Managing cookies in your browser</h2>
+      <p>You can see and delete cookies, and block them for any website, in your browser&rsquo;s settings. Your browser&rsquo;s help pages explain how. Blocking cookies won&rsquo;t affect how this website works.</p>
+      <h2 class="legal-h" id="contact">7. Questions</h2>
+      <p>If you have any questions about this policy, email <a href="mailto:hello@natureconnectscollectivecic.co.uk">hello@natureconnectscollectivecic.co.uk</a>.</p>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <div class="footer-logo-text">Nature Connects Collective</div>
+      <div class="tagline">Grounded in Nature. Connected in Community.</div>
+      <p>A Community Interest Company delivering nature-based wellbeing programmes in Halton, Cheshire and the North West.</p>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-h">Navigate</h2>
+      <a href="/#about">Our Values</a>
+      <a href="/#services">What We Do</a>
+      <a href="/#team">Who We Are</a>
+      <a href="/#audiences">Who We Work With</a>
+      <a href="/#mission">Our Story</a>
+      <a href="/#contact">Get in Touch</a>
+    </div>
+    <div class="footer-col">
+      <h2 class="footer-h">Our Services</h2>
+      <a href="/#services">Wellbeing in Nature</a>
+      <a href="/#services">Nature Connection</a>
+      <a href="/#services">Bushcraft &amp; Outdoor Skills</a>
+      <a href="/#services">Outdoor Cooking</a>
+      <a href="/#services">Outdoor Activities</a>
+      <a href="/#services">Natural Arts &amp; Crafts</a>
+      <a href="/#services">Festivals &amp; Events</a>
+      <a href="/#services">Coastal School</a>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <p class="footer-company">© 2026 Nature Connects Collective CIC. A community interest company registered in England and Wales, company number 17589115. Registered office: 20 Coney Grove, Brookvale, Runcorn, WA7 6BT.</p>
+    <p class="footer-legal"><a href="/privacy/">Privacy Notice</a><a href="/cookies/">Cookies Policy</a></p>
+  </div>
+</footer>
+
+<script>
+  window.addEventListener('scroll', () => {
+    document.querySelector('nav').style.padding = window.scrollY > 40 ? '.8rem 4vw' : '1rem 4vw';
+  }, { passive: true });
+  const mobileMenu = document.getElementById('mobileMenu');
+  const menuOpen = document.getElementById('menuOpen');
+  const menuClose = document.getElementById('menuClose');
+  function setMenu(open) {
+    mobileMenu.classList.toggle('open', open);
+    menuOpen.setAttribute('aria-expanded', String(open));
+    document.body.style.overflow = open ? 'hidden' : '';
+    (open ? menuClose : menuOpen).focus();
+  }
+  menuOpen.addEventListener('click', () => setMenu(true));
+  menuClose.addEventListener('click', () => setMenu(false));
+  mobileMenu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+  document.addEventListener('keydown', e => {
+    if (e.key === 'Escape' && mobileMenu.classList.contains('open')) setMenu(false);
+  });
+
+  // Contents list: highlight the section currently being read
+  const tocLinks = [...document.querySelectorAll('.legal-toc a')];
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(en => {
+      if (en.isIntersecting) {
+        tocLinks.forEach(l => l.setAttribute('aria-current', String(l.getAttribute('href') === '#' + en.target.id)));
+      }
+    });
+  }, { rootMargin: '-110px 0px -65% 0px' });
+  document.querySelectorAll('h2.legal-h').forEach(h => spy.observe(h));
+</script>
+</body>
+</html>

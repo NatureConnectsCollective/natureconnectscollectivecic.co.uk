@@ -162,10 +162,18 @@
 <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
 <meta name="theme-color" content="#1D4A3E">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
+  /* ── FONTS (self-hosted, SIL Open Font License; no requests to Google) ── */
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/cormorant-garamond-latin-300-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/cormorant-garamond-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/cormorant-garamond-latin-500-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: normal; font-weight: 600; font-display: swap; src: url('/fonts/cormorant-garamond-latin-600-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 300; font-display: swap; src: url('/fonts/cormorant-garamond-latin-300-italic.woff2') format('woff2'); }
+  @font-face { font-family: 'Cormorant Garamond'; font-style: italic; font-weight: 400; font-display: swap; src: url('/fonts/cormorant-garamond-latin-400-italic.woff2') format('woff2'); }
+  @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 300; font-display: swap; src: url('/fonts/dm-sans-latin-300-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 400; font-display: swap; src: url('/fonts/dm-sans-latin-400-normal.woff2') format('woff2'); }
+  @font-face { font-family: 'DM Sans'; font-style: normal; font-weight: 500; font-display: swap; src: url('/fonts/dm-sans-latin-500-normal.woff2') format('woff2'); }
+
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
   :root {
@@ -190,6 +198,7 @@
   }
 
   html { scroll-behavior: smooth; }
+  [id] { scroll-margin-top: 90px; }
 
   /* ── ACCESSIBILITY ── */
   a:focus-visible, button:focus-visible, select:focus-visible {
@@ -798,6 +807,8 @@
     letter-spacing: .04em; cursor: pointer;
     transition: background .2s, color .2s, box-shadow .2s; align-self: flex-start;
   }
+  .form-privacy { font-size: .8rem; color: var(--text-light); line-height: 1.6; }
+  .form-privacy a { color: var(--forest); text-decoration: underline; text-underline-offset: 3px; }
   .form-submit:hover { background: #8C5A10; color: var(--white); box-shadow: 0 6px 20px rgba(140,90,16,0.35); }
 
   /* ── FOOTER ── */
@@ -847,6 +858,11 @@
     font-size: 1.1rem; font-weight: 500; letter-spacing: .05em;
     color: var(--white);
   }
+
+  .footer-legal { display: flex; flex-wrap: wrap; gap: .4rem 1.4rem; }
+  .footer-bottom .footer-legal a { font-size: .78rem; color: rgba(245,240,232,.65); text-decoration: underline; text-underline-offset: 3px; }
+  .footer-bottom .footer-legal a:hover { color: var(--cream); }
+  .footer-company { max-width: 760px; line-height: 1.6; }
 
   /* ── WAVE DIVIDER ── */
   .wave-divider { line-height: 0; }
@@ -1292,6 +1308,7 @@
         <textarea id="message" name="message" placeholder="Tell us a bit about what you're looking for..." required></textarea>
       </div>
       <button type="submit" class="form-submit" id="form-btn">Send Message →</button>
+      <p class="form-privacy">We'll only use your details to reply to your enquiry. Read our <a href="/privacy/">Privacy Notice</a>.</p>
       <div id="form-success" style="display:none; color: var(--forest); font-size:.9rem; font-weight:400; padding:.8rem; background: var(--cream); border-radius: 8px; border-left: 3px solid var(--sage);">
         Thank you. We'll be in touch within two working days.
       </div>
@@ -1334,8 +1351,8 @@
     </div>
   </div>
   <div class="footer-bottom">
-    <p>© 2026 Nature Connects Collective CIC. Registered Community Interest Company. All rights reserved.</p>
-    <p>natureconnectscollectivecic.co.uk</p>
+    <p class="footer-company">© 2026 Nature Connects Collective CIC. A community interest company registered in England and Wales, company number 17589115. Registered office: 20 Coney Grove, Brookvale, Runcorn, WA7 6BT.</p>
+    <p class="footer-legal"><a href="/privacy/">Privacy Notice</a><a href="/cookies/">Cookies Policy</a></p>
   </div>
 </footer>
 
